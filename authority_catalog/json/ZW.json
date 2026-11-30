@@ -1869,7 +1869,7 @@
         "title": "三階教文獻綜述",
         "juans": 1,
         "cjk_chars": 6079,
-        "en_words": 325,
+        "en_words": 327,
         "byline": "西本照真",
         "contributors": [
             {
@@ -2467,7 +2467,7 @@
         "title": "藏外佛教文獻第二輯．卷首語",
         "juans": 1,
         "cjk_chars": 4536,
-        "en_words": 1842,
+        "en_words": 1843,
         "byline": "方廣錩",
         "contributors": [
             {
@@ -2501,7 +2501,7 @@
         "title": "大藏經編纂及電腦化研討會論文特集",
         "juans": 13,
         "cjk_chars": 65658,
-        "en_words": 648
+        "en_words": 650
     },
     "ZWa011": {
         "authorityID": "CA0008401",
@@ -2579,7 +2579,7 @@
         "title": "藏外佛教文獻第三輯．編委會名單",
         "juans": 1,
         "cjk_chars": 159,
-        "en_words": 213
+        "en_words": 214
     },
     "ZWa019": {
         "authorityID": "CA0008423",
@@ -2657,7 +2657,7 @@
         "title": "藏外佛教文獻第四輯．編委會名單",
         "juans": 1,
         "cjk_chars": 133,
-        "en_words": 210
+        "en_words": 211
     },
     "ZWa027": {
         "authorityID": "CA0008450",
@@ -2717,7 +2717,7 @@
         "title": "藏外佛教文獻第五輯．編委會名單",
         "juans": 1,
         "cjk_chars": 133,
-        "en_words": 210
+        "en_words": 211
     },
     "ZWa033": {
         "authorityID": "CA0008463",
@@ -2777,7 +2777,7 @@
         "title": "藏外佛教文獻第六輯．編委會名單",
         "juans": 1,
         "cjk_chars": 133,
-        "en_words": 210
+        "en_words": 211
     },
     "ZWa039": {
         "authorityID": "CA0008486",

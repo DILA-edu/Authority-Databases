@@ -26,7 +26,7 @@
           <principal>Marcus Bingenheimer 馬德偉</principal>
       </titleStmt>
         <publicationStmt>        
-            <date>2008-01-01 to 2026-11-01</date>
+            <date>2008-01-01 to 2026-12-01</date>
             <publisher>Dharma Drum Institute of Liberal Arts 法鼓文理學院</publisher>
             <pubPlace>Jinshan, Taiwan 台灣新北市金山區</pubPlace>  
             <availability status="free"><p>This electronic archive is distributed by Dharma Drum Institute of Liberal Arts under a <ref target="http://creativecommons.org/licenses/by-sa/3.0/">Creative Commons Attribution-ShareAlike 3.0 Unported License</ref>.</p>
@@ -490531,6 +490531,7 @@ In terms of both farm and forest lands， the Tarai was becoming Nepal's richest
  <district>中國-浙江省-杭州市-餘杭區</district>
  <listBibl>
   <bibl><ref target="http://buddhistinformatics.dila.edu.tw/fosizhi/ui.html?book=g016&amp;cpage=0858&amp;target=PL000000060558">g016p0858(淨慈寺志)</ref></bibl>
+  <bibl><ref target="http://buddhistinformatics.dila.edu.tw/fosizhi/ui.html?book=g007&amp;cpage=0653&amp;target=PL000000060558">g007p0653(《武林梵志．卷8．[蘇軾]》)</ref></bibl>
  </listBibl>
   <note type="category">寺廟、佛塔、佛教文化地點</note>
 </place>
@@ -490664,6 +490665,7 @@ In terms of both farm and forest lands， the Tarai was becoming Nepal's richest
  <district>中國-浙江省-杭州市-西湖區</district>
  <listBibl>
   <bibl><ref target="http://buddhistinformatics.dila.edu.tw/fosizhi/ui.html?book=g016&amp;cpage=1803&amp;target=PL000000060574">g016p1803(淨慈寺志)</ref></bibl>
+  <bibl><ref target="http://buddhistinformatics.dila.edu.tw/fosizhi/ui.html?book=g007&amp;cpage=0724&amp;target=PL000000060574">g007p0724(《武林梵志．卷8．[王守仁]》)</ref></bibl>
  </listBibl>
   <note type="category">地點,寺廟、佛塔、佛教文化地點</note>
 </place>
@@ -492416,6 +492418,309 @@ In terms of both farm and forest lands， the Tarai was becoming Nepal's richest
  <location><place key="PLD000929">西湖區</place><geo cert="low">120.0911 30.1442</geo></location>
  <district>中國-浙江省-杭州市-西湖區</district>
  <note>《新五代史》卷67：天祐元年，封鏐吳王，鏐建功臣堂，立碑紀功，列賓佐將校名氏於碑陰者五百人。（<ref target="https://zh.wikisource.org/zh-hant/%E6%96%B0%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B767">維基文庫_新五代史</ref>）2003年重建，占地11300平方米，建築面積4600平方米。重建後有銅獻殿、功臣堂、五王殿（正殿）及古戲臺等。（<ref target="https://zh.wikipedia.org/zh-tw/%E9%92%B1%E7%8E%8B%E7%A5%A0">維基百科_錢王祠</ref>）</note>
+  <note type="category">地點</note>
+</place>
+<place xml:id="PL000000060776">
+ <placeName xml:lang="zho-Hant">東嶺</placeName>
+ <placeName type="alternative" xml:lang="zho-Hant">牛頭山東嶺</placeName>
+ <district>中國-江蘇省-南京市-江寧區</district>
+ <listBibl>
+  <bibl><ref target="http://buddhistinformatics.dila.edu.tw/fosizhi/ui.html?book=g035&amp;cpage=0163&amp;target=PL000000060776">g035p0163(《武進天寧寺志．卷7》)</ref></bibl>
+ </listBibl>
+  <note type="category">地點,山峰、山脈</note>
+</place>
+<place xml:id="PL000000060777">
+ <placeName xml:lang="zho-Hant">麻蕻山慈慧禪庵</placeName>
+ <district>中國-安徽省-宣城市-廣德縣</district>
+ <listBibl>
+  <bibl><ref target="http://buddhistinformatics.dila.edu.tw/fosizhi/ui.html?book=g035&amp;cpage=0172&amp;target=PL000000060777">g035p0172(《武進天寧寺志．卷7》)</ref></bibl>
+ </listBibl>
+  <note type="category">地點,山峰、山脈,寺廟、佛塔、佛教文化地點</note>
+</place>
+<place xml:id="PL000000060778">
+ <placeName xml:lang="zho-Hant">安上鄉</placeName>
+ <placeName type="alternative" xml:lang="zho-Hant">武進縣安尚鄉</placeName>
+ <district>中國-江蘇省-常州市-武進區</district>
+ <listBibl>
+  <bibl><ref target="http://buddhistinformatics.dila.edu.tw/fosizhi/ui.html?book=g035&amp;cpage=0173&amp;target=PL000000060778">g035p0173(《武進天寧寺志．卷7》)</ref></bibl>
+ </listBibl>
+  <note type="category">地點</note>
+</place>
+<place xml:id="PL000000060779">
+ <placeName xml:lang="zho-Hant">孝思菴</placeName>
+ <placeName type="alternative" xml:lang="zho-Hant">孝思庵</placeName>
+ <district>中國-江蘇省-常州市-武進區</district>
+ <listBibl>
+  <bibl><ref target="http://buddhistinformatics.dila.edu.tw/fosizhi/ui.html?book=g035&amp;cpage=0173&amp;target=PL000000060779">g035p0173(《武進天寧寺志．卷7》)</ref></bibl>
+ </listBibl>
+  <note type="category">地點,寺廟、佛塔、佛教文化地點</note>
+</place>
+<place xml:id="PL000000060780">
+ <placeName xml:lang="zho-Hant">大乘院</placeName>
+ <district>中國-江蘇省-蘇州市-平江區</district>
+ <listBibl>
+  <bibl><ref target="http://buddhistinformatics.dila.edu.tw/fosizhi/ui.html?book=g035&amp;cpage=0173&amp;target=PL000000060780">g035p0173(《武進天寧寺志．卷7》)</ref></bibl>
+ </listBibl>
+  <note type="category">地點,寺廟、佛塔、佛教文化地點</note>
+</place>
+<place xml:id="PL000000060781">
+ <placeName xml:lang="zho-Hant">五峯山</placeName>
+ <placeName type="alternative" xml:lang="zho-Hant">潤州五峯山</placeName>
+ <district>中國-江蘇省-鎮江市-丹徒區</district>
+ <listBibl>
+  <bibl><ref target="http://buddhistinformatics.dila.edu.tw/fosizhi/ui.html?book=g035&amp;cpage=0185&amp;target=PL000000060781">g035p0185(《武進天寧寺志．卷7》)</ref></bibl>
+ </listBibl>
+  <note type="category">地點,山峰、山脈</note>
+</place>
+<place xml:id="PL000000060782">
+ <placeName xml:lang="zho-Hant">毘盧院</placeName>
+ <placeName type="alternative" xml:lang="zho-Hant">晉陵毘盧院</placeName>
+ <district>中國-江蘇省-常州市-天寧區</district>
+ <listBibl>
+  <bibl><ref target="http://buddhistinformatics.dila.edu.tw/fosizhi/ui.html?book=g035&amp;cpage=0195&amp;target=PL000000060782">g035p0195(《武進天寧寺志．卷7》)</ref></bibl>
+ </listBibl>
+  <note type="category">地點,寺廟、佛塔、佛教文化地點</note>
+</place>
+<place xml:id="PL000000060783">
+ <placeName xml:lang="zho-Hant">萬壽庵</placeName>
+ <placeName type="alternative" xml:lang="zho-Hant">城西萬壽庵</placeName>
+ <district>中國-廣東省-廣州市-越秀區</district>
+ <listBibl>
+  <bibl><ref target="http://buddhistinformatics.dila.edu.tw/fosizhi/ui.html?book=g035&amp;cpage=0197&amp;target=PL000000060783">g035p0197(《武進天寧寺志．卷5》)</ref></bibl>
+ </listBibl>
+  <note type="category">地點,寺廟、佛塔、佛教文化地點</note>
+</place>
+<place xml:id="PL000000060784">
+ <placeName xml:lang="zho-Hant">大慈閣</placeName>
+ <placeName type="alternative" xml:lang="zho-Hant">龍游大慈閣</placeName>
+ <district>中國-浙江省-衢州市-龍游縣</district>
+ <listBibl>
+  <bibl><ref target="http://buddhistinformatics.dila.edu.tw/fosizhi/ui.html?book=g035&amp;cpage=0221&amp;target=PL000000060784">g035p0221(《武進天寧寺志．卷5》)</ref></bibl>
+ </listBibl>
+  <note type="category">地點,寺廟、佛塔、佛教文化地點</note>
+</place>
+<place xml:id="PL000000060785">
+ <placeName xml:lang="zho-Hant">喇嘛洞</placeName>
+ <district>中國-江蘇省-常州市-天寧區</district>
+ <listBibl>
+  <bibl><ref target="http://buddhistinformatics.dila.edu.tw/fosizhi/ui.html?book=g035&amp;cpage=01229&amp;target=PL000000060785">g035p01229(《武進天寧寺志．卷5》)</ref></bibl>
+ </listBibl>
+  <note type="category">地點,山峰、山脈</note>
+</place>
+<place xml:id="PL000000060786">
+ <placeName xml:lang="zho-Hant">昌福寺</placeName>
+ <placeName type="alternative" xml:lang="zho-Hant">武進昌福寺</placeName>
+ <district>中國-江蘇省-常州市-武進區</district>
+ <listBibl>
+  <bibl><ref target="http://buddhistinformatics.dila.edu.tw/fosizhi/ui.html?book=g035&amp;cpage=0239&amp;target=PL000000060786">g035p0239(《武進天寧寺志．卷7》)</ref></bibl>
+ </listBibl>
+  <note type="category">地點,寺廟、佛塔、佛教文化地點</note>
+</place>
+<place xml:id="PL000000060787">
+ <placeName xml:lang="zho-Hant">獅子山寺</placeName>
+ <placeName type="alternative" xml:lang="zho-Hant">巴縣獅子山寺</placeName>
+ <district>中國-重慶市-市轄區-巴南區</district>
+ <listBibl>
+  <bibl><ref target="http://buddhistinformatics.dila.edu.tw/fosizhi/ui.html?book=g035&amp;cpage=0241&amp;target=PL000000060787">g035p0241(《武進天寧寺志．卷7》)</ref></bibl>
+ </listBibl>
+  <note type="category">地點,山峰、山脈,寺廟、佛塔、佛教文化地點</note>
+</place>
+<place xml:id="PL000000060788">
+ <placeName xml:lang="zho-Hant">三儒嶺</placeName>
+ <placeName type="alternative" xml:lang="zho-Hant">宜興三儒嶺</placeName>
+ <district>中國-江蘇省-無錫市-宜興市</district>
+ <listBibl>
+  <bibl><ref target="http://buddhistinformatics.dila.edu.tw/fosizhi/ui.html?book=g035&amp;cpage=0248&amp;target=PL000000060788">g035p0248(《武進天寧寺志．卷7》)</ref></bibl>
+ </listBibl>
+  <note type="category">地點,山峰、山脈,寺廟、佛塔、佛教文化地點</note>
+</place>
+<place xml:id="PL000000060789">
+ <placeName xml:lang="zho-Hant">重寧寺</placeName>
+ <district>中國-江蘇省-無錫市-宜興市</district>
+ <listBibl>
+  <bibl><ref target="http://buddhistinformatics.dila.edu.tw/fosizhi/ui.html?book=g035&amp;cpage=0250&amp;target=PL000000060789">g035p0250(《武進天寧寺志．卷7》)</ref></bibl>
+ </listBibl>
+  <note type="category">地點,寺廟、佛塔、佛教文化地點</note>
+</place>
+<place xml:id="PL000000060790">
+ <placeName xml:lang="zho-Hant">馬蹟山</placeName>
+ <district>中國-江蘇省-常州市-武進區</district>
+ <listBibl>
+  <bibl><ref target="http://buddhistinformatics.dila.edu.tw/fosizhi/ui.html?book=g035&amp;cpage=0251&amp;target=PL000000060790">g035p0251(《武進天寧寺志．卷7》)</ref></bibl>
+ </listBibl>
+  <note type="category">地點,山峰、山脈</note>
+</place>
+<place xml:id="PL000000060791">
+ <placeName xml:lang="zho-Hant">太白頂</placeName>
+ <placeName type="alternative" xml:lang="zho-Hant">桐柏山太白頂</placeName>
+ <district>中國-河南省-南陽市-桐柏縣</district>
+ <listBibl>
+  <bibl><ref target="http://buddhistinformatics.dila.edu.tw/fosizhi/ui.html?book=g035&amp;cpage=0256&amp;target=PL000000060791">g035p0256(《武進天寧寺志．卷7》)</ref></bibl>
+ </listBibl>
+  <note type="category">地點,山峰、山脈,寺廟、佛塔、佛教文化地點</note>
+</place>
+<place xml:id="PL000000060792">
+ <placeName xml:lang="zho-Hant">迎江寺</placeName>
+ <district>中國-安徽省-安慶市-迎江區</district>
+ <listBibl>
+  <bibl><ref target="http://buddhistinformatics.dila.edu.tw/fosizhi/ui.html?book=g035&amp;cpage=0256&amp;target=PL000000060792">g035p0256(《武進天寧寺志．卷7》)</ref></bibl>
+ </listBibl>
+  <note type="category">地點,寺廟、佛塔、佛教文化地點</note>
+</place>
+<place xml:id="PL000000060793">
+ <placeName xml:lang="zho-Hant">王祥廟</placeName>
+ <district>中國-江蘇省-常州市-天寧區</district>
+ <listBibl>
+  <bibl><ref target="http://buddhistinformatics.dila.edu.tw/fosizhi/ui.html?book=g035&amp;cpage=393&amp;target=PL000000060793">g035p393(《武進天寧寺志．卷末》)</ref></bibl>
+ </listBibl>
+  <note type="category">地點,寺廟、佛塔、佛教文化地點</note>
+</place>
+<place xml:id="PL000000060794">
+ <placeName xml:lang="zho-Hant">莊嚴寺</placeName>
+ <district>中國-上海市-市轄區-黃浦區</district>
+ <listBibl>
+  <bibl><ref target="http://buddhistinformatics.dila.edu.tw/fosizhi/ui.html?book=g033&amp;cpage=0394&amp;target=PL000000060794">g033p0394(《武進天寧寺志．卷末》)</ref></bibl>
+ </listBibl>
+  <note type="category">地點,寺廟、佛塔、佛教文化地點</note>
+</place>
+<place xml:id="PL000000060795">
+ <placeName xml:lang="zho-Hant">靈泉寺</placeName>
+ <placeName type="alternative" xml:lang="zho-Hant">月眉山靈泉寺</placeName>
+ <district>台灣-北區-基隆市-信義區</district>
+ <listBibl>
+  <bibl><ref target="http://buddhistinformatics.dila.edu.tw/fosizhi/ui.html?book=g035&amp;cpage=0395&amp;target=PL000000060795">g035p0395(《武進天寧寺志．卷末》)</ref></bibl>
+ </listBibl>
+  <note type="category">地點,山峰、山脈,寺廟、佛塔、佛教文化地點</note>
+</place>
+<place xml:id="PL000000060796">
+ <placeName xml:lang="zho-Hant">法雲寺</placeName>
+ <placeName type="alternative" xml:lang="zho-Hant">苗栗法雲寺</placeName>
+ <district>台灣-中區-苗栗縣-大湖</district>
+ <listBibl>
+  <bibl><ref target="http://buddhistinformatics.dila.edu.tw/fosizhi/ui.html?book=g035&amp;cpage=0385&amp;target=PL000000060796">g035p0385(《武進天寧寺志．卷末》)</ref></bibl>
+ </listBibl>
+  <note type="category">地點,寺廟、佛塔、佛教文化地點</note>
+</place>
+<place xml:id="PL000000060797">
+ <placeName xml:lang="zho-Hant">三聖庵</placeName>
+ <placeName type="alternative" xml:lang="zho-Hant">南京三聖庵</placeName>
+ <placeName type="alternative" xml:lang="zho-Hant">三聖殿</placeName>
+ <district>中國-江蘇省-南京市-棲霞區</district>
+ <listBibl>
+  <bibl><ref target="http://buddhistinformatics.dila.edu.tw/fosizhi/ui.html?book=g035&amp;cpage=0420&amp;target=PL000000060797">g035p0420(《武進天寧寺志．卷末》)</ref></bibl>
+ </listBibl>
+  <note type="category">地點,寺廟、佛塔、佛教文化地點</note>
+</place>
+<place xml:id="PL000000060798">
+ <placeName xml:lang="zho-Hant">戒壇院</placeName>
+ <location><geo cert="low">112.998788 34.492964</geo></location>
+ <district></district>
+ <note>在會善寺，貞峻納法於此。（T50n2061_p0810a29）</note>
+ <listBibl>
+  <bibl>( CBETA T50n2061_p0810a29 ) 宋高僧傳  </bibl>
+ </listBibl>
+  <note type="category">地點,寺廟、佛塔、佛教文化地點</note>
+</place>
+<place xml:id="PL000000060799">
+ <placeName xml:lang="zho-Hant">斗方寺</placeName>
+ <placeName type="alternative" xml:lang="zho-Hant">淮之斗方</placeName>
+ <placeName type="alternative" xml:lang="zho-Hant">淮山斗方寺</placeName>
+ <district>中國-湖北省-黃岡市-蘄春縣</district>
+ <listBibl>
+  <bibl><ref target="http://buddhistinformatics.dila.edu.tw/fosizhi/ui.html?book=g037&amp;cpage=0065&amp;target=PL000000060799">g037p0065(《金山龍游禪寺志略．卷1．宋佛印了元禪師》)</ref></bibl>
+ </listBibl>
+  <note type="category">地點,山峰、山脈,寺廟、佛塔、佛教文化地點</note>
+</place>
+<place xml:id="PL000000060800">
+ <placeName xml:lang="zho-Hant">望州亭</placeName>
+ <placeName type="alternative" xml:lang="zho-Hant">雪峰山望州亭</placeName>
+ <district></district>
+ <note>「雪峰三處相見」公案
+僧問雪峯曰：「『望州亭與汝相見了也』，意旨如何？」
+師曰：「左眼半斤。」
+曰：「『烏石嶺與汝相見了也』，作麼生？」
+師曰：「右眼八兩。」
+曰：「『僧堂前與汝相見了也』，又且如何？」</note>
+ <listBibl>
+  <bibl><ref target="http://buddhistinformatics.dila.edu.tw/fosizhi/ui.html?book=g037&amp;cpage=0085&amp;target=PL000000060800">g037p0085(《金山龍游禪寺志略．卷1．宋退菴道奇禪師》)</ref></bibl>
+ </listBibl>
+  <note type="category">非人界</note>
+</place>
+<place xml:id="PL000000060801">
+ <placeName xml:lang="zho-Hant">烏石嶺</placeName>
+ <district></district>
+ <note>「雪峰三處相見」公案 
+僧問雪峯曰：「『望州亭與汝相見了也』，意旨如何？」 師曰：「左眼半斤。」 曰：「『烏石嶺與汝相見了也』，作麼生？」 師曰：「右眼八兩。」 曰：「『僧堂前與汝相見了也』，又且如何？」</note>
+ <listBibl>
+  <bibl><ref target="http://buddhistinformatics.dila.edu.tw/fosizhi/ui.html?book=g037&amp;cpage=0085&amp;target=PL000000060801">g037p0085(《金山龍游禪寺志略．卷1．宋退菴道奇禪師》)</ref></bibl>
+ </listBibl>
+  <note type="category">非人界</note>
+</place>
+<place xml:id="PL000000060802">
+ <placeName xml:lang="zho-Hant">風波亭</placeName>
+ <district>中國-浙江省-杭州市-西湖區</district>
+ <listBibl>
+  <bibl><ref target="http://buddhistinformatics.dila.edu.tw/fosizhi/ui.html?book=g037&amp;cpage=0264&amp;target=PL000000060802">g037p0264(《金山龍游禪寺志略．卷2．道月》)</ref></bibl>
+ </listBibl>
+  <note type="category">地點</note>
+</place>
+<place xml:id="PL000000060803">
+ <placeName xml:lang="zho-Hant">忠靈院</placeName>
+ <district>中國-安徽省-黃山市-歙縣</district>
+ <listBibl>
+  <bibl><ref target="http://buddhistinformatics.dila.edu.tw/fosizhi/ui.html?book=g037&amp;cpage=0670&amp;target=PL000000060803">g037p0670(《金山龍游禪寺志略．金山江天寺鐵舟海和尚塔銘》)</ref></bibl>
+ </listBibl>
+  <note type="category">地點,寺廟、佛塔、佛教文化地點</note>
+</place>
+<place xml:id="PL000000060804">
+ <placeName xml:lang="zho-Hant">大鉢寺</placeName>
+ <placeName type="alternative" xml:lang="zho-Hant">大名大鉢寺</placeName>
+ <placeName type="alternative" xml:lang="zho-Hant">天鉢寺</placeName>
+ <district>中國-河北省-邯鄲市-大名縣</district>
+ <listBibl>
+  <bibl><ref target="http://buddhistinformatics.dila.edu.tw/fosizhi/ui.html?book=g007&amp;cpage=0640&amp;target=PL000000060804">g007p0640(《武林梵志．卷8．[趙抃]》)</ref></bibl>
+ </listBibl>
+  <note type="category">地點,寺廟、佛塔、佛教文化地點</note>
+</place>
+<place xml:id="PL000000060805">
+ <placeName xml:lang="zho-Hant">悟真院</placeName>
+ <district>中國-江蘇省-南京市-市轄區</district>
+ <listBibl>
+  <bibl><ref target="http://buddhistinformatics.dila.edu.tw/fosizhi/ui.html?book=g007&amp;cpage=0652&amp;target=PL000000060805">g007p0652(《武林梵志．卷8．[王安石]》)</ref></bibl>
+ </listBibl>
+  <note type="category">地點,寺廟、佛塔、佛教文化地點</note>
+</place>
+<place xml:id="PL000000060806">
+ <placeName xml:lang="zho-Hant">梁山濼</placeName>
+ <district>中國-山東省-濟寧市-梁山縣</district>
+ <listBibl>
+  <bibl><ref target="http://buddhistinformatics.dila.edu.tw/fosizhi/ui.html?book=g007&amp;cpage=0690&amp;target=PL000000060806">g007p0690(《武林梵志．卷8．[貫雲石]》)</ref></bibl>
+ </listBibl>
+  <note type="category">地點</note>
+</place>
+<place xml:id="PL000000060807">
+ <placeName xml:lang="zho-Hant">棲雲菴</placeName>
+ <placeName type="alternative" xml:lang="zho-Hant">江千棲雲菴</placeName>
+ <district>中國-浙江省-杭州市-上城區</district>
+ <listBibl>
+  <bibl><ref target="http://buddhistinformatics.dila.edu.tw/fosizhi/ui.html?book=g007&amp;cpage=0690&amp;target=PL000000060807">g007p0690(《武林梵志．卷8．[貫雲石]》)</ref></bibl>
+ </listBibl>
+  <note type="category">地點</note>
+</place>
+<place xml:id="PL000000060808">
+ <placeName xml:lang="zho-Hant">青蘿山</placeName>
+ <district>中國-浙江省-金華市-浦江縣</district>
+ <listBibl>
+  <bibl><ref target="http://buddhistinformatics.dila.edu.tw/fosizhi/ui.html?book=g007&amp;cpage=0715&amp;target=PL000000060808">g007p0715(《武林梵志．卷8．[宋濂]》)</ref></bibl>
+ </listBibl>
+  <note type="category">地點,山峰、山脈</note>
+</place>
+<place xml:id="PL000000060809">
+ <placeName xml:lang="zho-Hant">羅山石室</placeName>
+ <district>中國-浙江省-金華市-浦江縣</district>
+ <listBibl>
+  <bibl><ref target="http://buddhistinformatics.dila.edu.tw/fosizhi/ui.html?book=g007&amp;cpage=0716&amp;target=PL000000060809">g007p0716(《武林梵志．卷8．[宋濂]》)</ref></bibl>
+ </listBibl>
   <note type="category">地點</note>
 </place>
       </listPlace>     

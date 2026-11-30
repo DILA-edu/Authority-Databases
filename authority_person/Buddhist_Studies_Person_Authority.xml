@@ -28,7 +28,7 @@
         <publicationStmt>        
             <publisher>Dharma Drum Institute of Liberal Arts 法鼓文理學院</publisher>
             <pubPlace>Jinshan, Taiwan 台灣新北市金山區</pubPlace>  
-            <date>2008-01-01 to 2026-11-12</date>
+            <date>2008-01-01 to 2026-12-01</date>
             <availability status="free"><p>This electronic archive is distributed by Dharma Drum Institute of Liberal Arts under a <ref target="http://creativecommons.org/licenses/by-sa/3.0/">Creative Commons Attribution-ShareAlike 3.0 Unported License</ref>.</p>
             </availability>
         </publicationStmt>
@@ -267561,6 +267561,12 @@ X86n1601_p0415a25）
         <bibl>（望月‧卷六‧附錄：049）</bibl>
       </desc>
     </relation>
+    <relation type="teacher" active="A049908" n="日用">
+      <desc>
+        <bibl>《金山龍游禪寺志略．卷1．宋佛印了元禪師》</bibl>
+        <ref type="url">http://dev.dila.edu.tw/fosizhi/ui.html?book=g037%26cpage=0064</ref>
+      </desc>
+    </relation>
     <relation type="student" active="A025638" n="懷吉">
       <desc>
         <bibl>《續傳燈錄》卷9：「佛印元禪師法嗣……寶林懷吉禪師」(CBETA, T51, no. 2077, p. 522, b27-29)
@@ -301813,7 +301819,7 @@ X86n1601_p0415a25）
     唐
   </note>
   <note type="monk">是</note>
-  <note type="concise">開州刺史，釋神皓（717-791）之弟子。（宋僧索引：374）</note>
+  <note type="concise">開州刺史，釋神皓（717-791）之弟子。（宋僧索引：374；唐刺史考：2853）</note>
 
   <listRelation>
     <relation type="teacher" active="A011078" n="神皓">
@@ -411672,6 +411678,18 @@ X86n1601_p0415a25）
     <relation type="teacher" active="A042227" n="悟心融">
       <desc>
         <bibl>《金山志．卷3．福城》：「嗣法悟心融。」(《中國佛寺史志彙刊》，第1輯，第38冊，頁0178)</bibl>
+      </desc>
+    </relation>
+    <relation type="teacher" active="A049925" n="映天">
+      <desc>
+        <bibl>《金山龍游禪寺志略．卷2．若氷》</bibl>
+        <ref type="url">http://dev.dila.edu.tw/fosizhi/ui.html?book=g037%26cpage=0283</ref>
+      </desc>
+    </relation>
+    <relation type="teacher" active="A049926" n="人宥律師">
+      <desc>
+        <bibl>《金山龍游禪寺志略．卷2．若氷》</bibl>
+        <ref type="url">http://dev.dila.edu.tw/fosizhi/ui.html?book=g037%26cpage=0283</ref>
       </desc>
     </relation>
   </listRelation>
@@ -612628,13 +612646,14 @@ https：//cbetaonline.dila.edu.tw/zh/X84n1580_p0283b02</note>
 <person xml:id="A025445" ana="historical">
   <persName xml:lang="zho-Hant">普聰</persName>
   <persName type="alternative" xml:lang="zho-Hant">投子普聰</persName>
+  <persName type="alternative" xml:lang="zho-Hant">投子聰禪師</persName>
   <sex value="1"/>
   <note type="dynasty">
     北宋
   </note>
   <note type="sect">雲門宗 </note>
   <note type="monk">是</note>
-  <note type="concise">慧林圓照弟子。（T51n2077_p0563b09）</note>
+  <note type="concise">慧林圓照弟子。（T51n2077_p0563b09）；黃庭堅與周元翁之書道：投子聰禪師、海會演禪師，道行高重，皆可親近，若從文章之士學妄言綺語，只增無明種子也。（g007p0668）</note>
 
   <listRelation>
     <relation type="teacher" active="A014482" n="宗本">
@@ -1060270,6 +1060289,15 @@ JB413《黃蓮東巖禪師語錄》清 黃蓮東巖說　機琇記錄　黎元�
   </note>
   <note type="monk">是</note>
   <note type="concise">乃常熟珍禪師法嗣。南嶽下十四世傳臨濟宗。（g037p0070）</note>
+
+  <listRelation>
+    <relation type="teacher" active="A049909" n="常熟珍">
+      <desc>
+        <bibl>《金山龍游禪寺志略．卷1．宋慧滿禪師》</bibl>
+        <ref type="url">http://dev.dila.edu.tw/fosizhi/ui.html?book=g037%26cpage=0070</ref>
+      </desc>
+    </relation>
+  </listRelation>
 </person>
 <person xml:id="A045635" ana="historical">
   <persName xml:lang="zho-Hant">佛日</persName>
@@ -1123104,6 +1123132,558 @@ http：//buddhistinformatics.dila.edu.tw/fosizhi/ui.html？book=g012</note>
   </note>
   <note type="monk">否</note>
   <note type="concise">民國時期刻石工匠。為密源證蓮和尚篆刻塔銘。（g035p0401）</note>
+</person>
+<person xml:id="A049907" ana="historical">
+  <persName xml:lang="zho-Hant">朱德</persName>
+  <sex value="1"/>
+  <note type="dynasty">
+    唐
+    五代十國
+  </note>
+  <note type="monk">否</note>
+  <note type="concise">唐朝江蘇吳郡獵人。唐末五代高僧釋彥偁為老虎拔箭，感動獵師朱德，使其悔改向善，不再打獵。（g036p0072）</note>
+</person>
+<person xml:id="A049908" ana="historical">
+  <persName xml:lang="zho-Hant">日用</persName>
+  <persName type="alternative" xml:lang="zho-Hant">寶積寺沙門日用</persName>
+  <sex value="1"/>
+  <note type="dynasty">
+    北宋
+  </note>
+  <note type="monk">是</note>
+  <note type="concise">北宋饒州浮梁寶積寺僧人。了元佛印禪師拜其為師出家。（g037p0064）</note>
+
+  <listRelation>
+    <relation type="student" active="A009839" n="了元">
+      <desc>
+        <bibl>《金山龍游禪寺志略．卷1．宋佛印了元禪師》</bibl>
+        <ref type="url">http://dev.dila.edu.tw/fosizhi/ui.html?book=g037%26cpage=0064</ref>
+      </desc>
+    </relation>
+  </listRelation>
+</person>
+<person xml:id="A049909" ana="historical">
+  <persName xml:lang="zho-Hant">常熟珍</persName>
+  <sex value="1"/>
+  <note type="dynasty">
+    北宋
+  </note>
+  <note type="monk">是</note>
+  <note type="concise">北宋臨濟宗僧人（南嶽下十三世禪師）。（g037p0070）</note>
+
+  <listRelation>
+    <relation type="student" active="A045634" n="慧滿">
+      <desc>
+        <bibl>《金山龍游禪寺志略．卷1．宋慧滿禪師》</bibl>
+        <ref type="url">http://dev.dila.edu.tw/fosizhi/ui.html?book=g037%26cpage=0070</ref>
+      </desc>
+    </relation>
+  </listRelation>
+</person>
+<person xml:id="A049910" ana="historical">
+  <persName xml:lang="zho-Hant">趙子崧</persName>
+  <persName type="alternative" xml:lang="zho-Hant">伯山</persName>
+  <persName type="alternative" xml:lang="zho-Hant">延康殿學士</persName>
+  <sex value="1"/>
+  <note type="dynasty">
+    北宋
+    南宋
+  </note>
+  <note type="monk">否</note>
+  <note type="concise">宋朝宗室，燕懿王趙德昭的五世孫。建炎元年五月，宋高宗任命寶文閣學士趙子崧為延康殿學士、知鎮江府。（g037p0081）</note>
+</person>
+<person xml:id="A049911" ana="historical">
+  <persName xml:lang="zho-Hant">焦山和尚</persName>
+  <sex value="1"/>
+  <note type="dynasty">
+    北宋
+    南宋
+  </note>
+  <note type="monk">是</note>
+  <note type="concise">宋朝江蘇鎮江焦山寺僧人。焦山和尚白槌云：「法筵龍象眾，當觀第一義。」圓悟克勤師乃云：「適來未陞此座，第一義已自現成。如今槌下分疎，知他是第幾義也！還有打成一片、解觀得底麼？試出來對眾舉看。」（g037p0081）</note>
+</person>
+<person xml:id="A049912" ana="historical">
+  <persName xml:lang="zho-Hant">東旭</persName>
+  <persName type="alternative" xml:lang="zho-Hant">天隆寺監院東旭</persName>
+  <sex value="1"/>
+  <note type="dynasty">
+    清
+  </note>
+  <note type="monk">是</note>
+  <note type="concise">清朝湖北江陵天隆寺僧人（監院）。曾與當地居士蘇息吾等供養法衣，禮請鐵舟行海禪師上堂說法（問答與開示）。（g037p0119）</note>
+</person>
+<person xml:id="A049913" ana="historical">
+  <persName xml:lang="zho-Hant">蘇息吾</persName>
+  <sex value="1"/>
+  <note type="dynasty">
+    清
+  </note>
+  <note type="monk">否</note>
+  <note type="concise">清朝湖北江陵地區居士。曾與天隆寺監院東旭等人供養法衣，禮請鐵舟行海禪師上堂說法（問答與開示）。（g037p0119）</note>
+</person>
+<person xml:id="A049914" ana="historical">
+  <persName xml:lang="zho-Hant">鎮海將軍董大護法</persName>
+  <sex value="1"/>
+  <note type="dynasty">
+    清
+  </note>
+  <note type="monk">否</note>
+  <note type="concise">清朝地方官員：鎮海將軍（清代駐防浙江鎮海的武官）。曾於佛誕日禮請法乳超樂禪師升座說法。（g037p0125）</note>
+</person>
+<person xml:id="A049915" ana="historical">
+  <persName xml:lang="zho-Hant">陶岱</persName>
+  <persName type="alternative" xml:lang="zho-Hant">江西總督陶公</persName>
+  <persName type="alternative" xml:lang="zho-Hant">瓜爾佳氏</persName>
+  <sex value="1"/>
+  <note type="dynasty">
+    清
+  </note>
+  <note type="placeOfOrigin">
+    <placeName>滿洲
+      <ref target="http://authority.dila.edu.tw/place/">PL000000058842</ref>
+    </placeName>
+  </note>
+  <note type="monk">否</note>
+  <note type="concise">清朝滿洲正藍旗人，官員（兩江總督）。康熙皇帝南巡駐蹕在鎮江金山寺時，超樂禪師當面奏請皇帝，獲准將《磬山修祖語錄》編入《大藏經》。陶岱與江寧理事同知賁泰，江寧縣令陳九睦共同護送語錄的刻印木版進入南京（南藏）收存。（g037p0130）</note>
+</person>
+<person xml:id="A049916" ana="historical">
+  <persName xml:lang="zho-Hant">賁泰</persName>
+  <persName type="alternative" xml:lang="zho-Hant">江寧理事同知賁泰</persName>
+  <sex value="1"/>
+  <note type="dynasty">
+    清
+  </note>
+  <note type="monk">否</note>
+  <note type="concise">清朝地方官員「理事同知」為正五品官，專責處理駐防八旗與漢民交涉事務，通常由旗人擔任。康熙皇帝南巡駐蹕在鎮江金山寺時，超樂禪師當面奏請皇帝，獲准將《磬山修祖語錄》編入《大藏經》。與兩江總督陶岱，江寧縣令陳九睦等共同護送語錄的刻印木版進入南京（南藏）收存。（g037p0130）</note>
+</person>
+<person xml:id="A049917" ana="historical">
+  <persName xml:lang="zho-Hant">陳九睦</persName>
+  <persName type="alternative" xml:lang="zho-Hant">江寧知縣陳九睦</persName>
+  <sex value="1"/>
+  <note type="dynasty">
+    清
+  </note>
+  <note type="monk">否</note>
+  <note type="concise">清朝地方官員，漢軍鑲黃旗人，例監出身於康熙三十六年（1697年）出任江寧縣知縣。康熙皇帝南巡駐蹕在鎮江金山寺時，超樂禪師當面奏請皇帝，獲准將《磬山修祖語錄》編入《大藏經》。陶岱與江寧理事同知賁泰，江寧縣令陳九睦共同護送語錄的刻印木版進入南京（南藏）收存。（g037p0130）</note>
+</person>
+<person xml:id="A049918" ana="historical">
+  <persName xml:lang="zho-Hant">馬三奇</persName>
+  <persName type="alternative" xml:lang="zho-Hant">鎮海將軍馬</persName>
+  <sex value="1"/>
+  <note type="dynasty">
+    清
+  </note>
+  <note type="monk">否</note>
+  <note type="concise">清朝地方官員（鎮守鎮江的最高軍事長官「鎮海將軍」）。（g037p0144）</note>
+</person>
+<person xml:id="A049919" ana="historical">
+  <persName xml:lang="zho-Hant">副都統崔</persName>
+  <sex value="1"/>
+  <note type="dynasty">
+    清
+  </note>
+  <note type="monk">否</note>
+  <note type="concise">清朝地方官員（鎮海將軍轄下分管左右翼八旗事務的兩位副都統，護法）。（g037p0144）</note>
+</person>
+<person xml:id="A049920" ana="historical">
+  <persName xml:lang="zho-Hant">副都統黃</persName>
+  <sex value="1"/>
+  <note type="dynasty">
+    清
+  </note>
+  <note type="monk">否</note>
+  <note type="concise">清朝地方官員（鎮海將軍轄下分管左右翼八旗事務的兩位副都統，護法）。（g037p0144）</note>
+</person>
+<person xml:id="A049921" ana="historical">
+  <persName xml:lang="zho-Hant">管本山防禦張</persName>
+  <sex value="1"/>
+  <note type="dynasty">
+    清
+  </note>
+  <note type="monk">否</note>
+  <note type="concise">清朝官員。「防禦」是清代八旗武官的官職名稱（正五品），當時清廷派有八旗軍官專責管理與防衛金山寺一帶的治安，即「管本山防禦」，當時任職的為張姓與景姓兩位武官。（g037p0144）</note>
+</person>
+<person xml:id="A049922" ana="historical">
+  <persName xml:lang="zho-Hant">管本山防禦景</persName>
+  <sex value="1"/>
+  <note type="dynasty">
+    清
+  </note>
+  <note type="monk">否</note>
+  <note type="concise">清朝官員。「防禦」是清代八旗武官的官職名稱（正五品），當時清廷派有八旗軍官專責管理與防衛金山寺一帶的治安，即「管本山防禦」，當時任職的為張姓與景姓兩位武官。（g037p0144）</note>
+</person>
+<person xml:id="A049923" ana="historical">
+  <persName xml:lang="zho-Hant">藍繼宗</persName>
+  <persName type="alternative" xml:lang="zho-Hant">承祖</persName>
+  <sex value="1"/>
+  <note type="dynasty">
+    南漢
+    北宋
+  </note>
+  <note type="placeOfOrigin">
+    <placeName>廣州
+      <ref target="http://authority.dila.edu.tw/place/">PL000000030461</ref>
+    </placeName>
+  </note>
+  <note type="monk">否</note>
+  <note type="concise">南漢、北宋宦官。宋代澤心寺（今江蘇鎮江金山寺）僧人釋幼聰，在宋真宗咸平初年（約西元998年），向朝廷進獻了金山的地圖。真宗皇帝下詔派遣宦官藍繼宗，賞賜《大藏經》給寺院。（g037p0265）</note>
+</person>
+<person xml:id="A049924" ana="historical">
+  <persName xml:lang="zho-Hant">江德明</persName>
+  <sex value="1"/>
+  <note type="dynasty">
+    北宋
+  </note>
+  <note type="monk">否</note>
+  <note type="concise">北宋宦官。天禧五年（1021年），朝廷派遣宦官江德明前往龍游寺（鎮江金山寺）院修繕裝飾佛像，並撥款三百萬錢購買木材來重修寺廟。（g037p0265）</note>
+</person>
+<person xml:id="A049925" ana="historical">
+  <persName xml:lang="zho-Hant">映天</persName>
+  <persName type="alternative" xml:lang="zho-Hant">羅漢寺映天</persName>
+  <sex value="1"/>
+  <note type="dynasty">
+    明
+  </note>
+  <note type="placeOfOrigin">
+    <placeName>渠縣
+      <ref target="http://authority.dila.edu.tw/place/">PL000000036990</ref>
+    </placeName>
+  </note>
+  <note type="monk">是</note>
+  <note type="concise">明末清初四川羅漢寺僧人。為福城若冰禪師的叔父。若冰禪師八歲時在渠縣的羅漢寺剃度出家，拜映天為師。（g037p0283）</note>
+
+  <listRelation>
+    <relation type="student" active="A016021" n="福城">
+      <desc>
+        <bibl>《金山龍游禪寺志略．卷2．若氷》</bibl>
+        <ref type="url">http://dev.dila.edu.tw/fosizhi/ui.html?book=g037%26cpage=0283</ref>
+      </desc>
+    </relation>
+  </listRelation>
+</person>
+<person xml:id="A049926" ana="historical">
+  <persName xml:lang="zho-Hant">人宥律師</persName>
+  <persName type="alternative" xml:lang="zho-Hant">金陵人宥律師</persName>
+  <sex value="1"/>
+  <note type="dynasty">
+    明
+  </note>
+  <note type="monk">是</note>
+  <note type="concise">明朝金陵僧人。福城若冰禪師在其座下受具足戒。（g037p0283）</note>
+
+  <listRelation>
+    <relation type="student" active="A016021" n="福城">
+      <desc>
+        <bibl>《金山龍游禪寺志略．卷2．若氷》</bibl>
+        <ref type="url">http://dev.dila.edu.tw/fosizhi/ui.html?book=g037%26cpage=0283</ref>
+      </desc>
+    </relation>
+  </listRelation>
+</person>
+<person xml:id="A049927" ana="historical">
+  <persName xml:lang="zho-Hant">德蕊香和尚</persName>
+  <sex value="1"/>
+  <note type="dynasty">
+    明
+  </note>
+  <note type="monk">是</note>
+  <note type="concise">明朝僧人。鐵舟行海禪師依其座下剃度出家。（g037p0671）</note>
+</person>
+<person xml:id="A049928" ana="historical">
+  <persName xml:lang="zho-Hant">吳惟華</persName>
+  <persName type="alternative" xml:lang="zho-Hant">稚恭</persName>
+  <persName type="alternative" xml:lang="zho-Hant">吳漕督</persName>
+  <persName type="alternative" xml:lang="zho-Hant">恭順侯</persName>
+  <sex value="1"/>
+  <note type="dynasty">
+    明
+    清
+  </note>
+  <note type="placeOfOrigin">
+    <placeName>順天府
+      <ref target="http://authority.dila.edu.tw/place/">PL000000000325</ref>
+    </placeName>
+  </note>
+  <note type="monk">否</note>
+  <note type="concise">明末清初的政治人物，曾任清朝漕運總督（世稱「吳漕督」）並受封恭順侯。他出身明朝勳臣世家，在清軍入關後率先降清，卻因貪瀆不法與結交內監，最終落得削爵流放的下場。景仰並皈依在鐵舟行海禪師門下。（g037p0675）</note>
+</person>
+<person xml:id="A049929" ana="historical">
+  <persName xml:lang="zho-Hant">張公選</persName>
+  <persName type="alternative" xml:lang="zho-Hant">張銓部公選</persName>
+  <sex value="1"/>
+  <note type="dynasty">
+    明
+    清
+  </note>
+  <note type="placeOfOrigin">
+    <placeName>丹徒
+      <ref target="http://authority.dila.edu.tw/place/">PL000000010977</ref>
+    </placeName>
+  </note>
+  <note type="monk">否</note>
+  <note type="concise">清朝初年官員（銓部，吏部官員）。景仰並皈依在鐵舟行海禪師門下。（g037p0675）</note>
+</person>
+<person xml:id="A049930" ana="historical">
+  <persName xml:lang="zho-Hant">暹律師</persName>
+  <sex value="1"/>
+  <note type="dynasty">
+    唐
+  </note>
+  <note type="monk">是</note>
+  <note type="concise">唐朝僧人。與唐弘文館學士禇亮交遊，禇亮著有《與暹律師等書》。褚亮自稱「弟子」，提及自己在華岳附近建立僧宇，因寺院初建而禪誦尚少，特致書邀請暹律師等高僧前來住持、弘法。（g007p0622）</note>
+</person>
+<person xml:id="A049931" ana="historical">
+  <persName xml:lang="zho-Hant">王勔</persName>
+  <sex value="1"/>
+  <note type="dynasty">
+    唐
+  </note>
+  <note type="placeOfOrigin">
+    <placeName>龍門
+      <ref target="http://authority.dila.edu.tw/place/">PL000000005236</ref>
+    </placeName>
+  </note>
+  <note type="monk">否</note>
+  <note type="concise">唐朝官員，官至涇州刺史。唐朝齊州長史王福畤長子，詩人王勃之長兄。名士杜易簡稱讚他們三兄弟為王家的「三珠樹」。（g007p0632）</note>
+</person>
+<person xml:id="A049932" ana="historical">
+  <persName xml:lang="zho-Hant">王勮</persName>
+  <persName type="alternative" xml:lang="zho-Hant">王劇</persName>
+  <sex value="1"/>
+  <note type="dynasty">
+    唐
+  </note>
+  <note type="placeOfOrigin">
+    <placeName>龍門
+      <ref target="http://authority.dila.edu.tw/place/">PL000000005236</ref>
+    </placeName>
+  </note>
+  <note type="monk">否</note>
+  <note type="concise">唐朝官員，弘文館学士、侍郎（吏部侍郎）。唐朝齊州長史王福畤之子，詩人王勃之次兄。（g007p0632）</note>
+</person>
+<person xml:id="A049933" ana="historical">
+  <persName xml:lang="zho-Hant">杜易簡</persName>
+  <sex value="1"/>
+  <note type="dynasty">
+    唐
+  </note>
+  <note type="placeOfOrigin">
+    <placeName>襄州
+      <ref target="http://authority.dila.edu.tw/place/">PL000000027118</ref>
+    </placeName>
+  </note>
+  <note type="monk">否</note>
+  <note type="concise">唐代初年的文學家與官員。早慧，九歲能寫文章。長大後，博學有名。姨表兄中書令岑文本非常器重他。登進士第，補渭南縣尉。唐高宗咸亨初年，擔任殿中侍御史。（g007p0623）</note>
+</person>
+<person xml:id="A049934" ana="historical">
+  <persName xml:lang="zho-Hant">許昌齡</persName>
+  <sex value="1"/>
+  <note type="dynasty">
+    北宋
+  </note>
+  <note type="monk">否</note>
+  <note type="concise">北宋仁宗時期的道士（史料多稱其為「道人」），以隱居深山、作詩明志聞名。代表詩作〈南莊〉描寫了深山居所的清幽環境與不問世事的淡泊心境。遊太清宮時遇歐陽修，歐陽修邀請他到州府書齋中交談，聽了他的話後感到豁然開朗。（g007p0642）</note>
+</person>
+<person xml:id="A049935" ana="historical">
+  <persName xml:lang="zho-Hant">盧媚兒</persName>
+  <sex value="1"/>
+  <note type="dynasty">
+    北宋
+  </note>
+  <note type="monk">否</note>
+  <note type="concise">北宋歐陽修宅中婢女。歐陽修晚年退休居潁州，當時家中有一位名叫盧媚兒的侍女，口中常常散發出蓮花的香氣，人莫測其由。正好有一僧人從蜀地（今四川）前來，歐陽告之，僧云，此女前世為尼，誦法華經三十年，一念之誤。遂至於此。公未之信。取經測試之，後公於是始信修種之言。（g007p0644）</note>
+</person>
+<person xml:id="A049936" ana="historical">
+  <persName xml:lang="zho-Hant">傅堯俞</persName>
+  <persName type="alternative" xml:lang="zho-Hant">欽之</persName>
+  <persName type="alternative" xml:lang="zho-Hant">獻簡</persName>
+  <sex value="1"/>
+  <note type="dynasty">
+    北宋
+  </note>
+  <note type="placeOfOrigin">
+    <placeName>鄆州
+      <ref target="http://authority.dila.edu.tw/place/">PL000000021689</ref>
+    </placeName>
+  </note>
+  <note type="monk">否</note>
+  <note type="concise">北宋官員（中書侍郎），諡號獻簡。元祐中，蘇軾、孫覺、傅堯俞薦陳師道於朝，授徐州教授。（g007p0656）</note>
+</person>
+<person xml:id="A049937" ana="historical">
+  <persName xml:lang="zho-Hant">覺長老</persName>
+  <persName type="alternative" xml:lang="zho-Hant">覺闍黎</persName>
+  <sex value="1"/>
+  <note type="dynasty">
+    南宋
+  </note>
+  <note type="monk">是</note>
+  <note type="concise">南宋僧人。與南宋宰相史浩友好。曾有一念之差的對話，另有覺長老轉世為史浩之子史彌遠的傳說：一日，浩坐廳上，儼然見覺，突入堂中，使人往寺亷之，則報覺死矣。茶頃，浩後院弄璋，浩默然知為覺也，遂以覺為小名及長，名之曰彌遠。（g007p0662）</note>
+</person>
+<person xml:id="A049938" ana="historical">
+  <persName xml:lang="zho-Hant">胡逸老</persName>
+  <sex value="1"/>
+  <note type="dynasty">
+    北宋
+  </note>
+  <note type="monk">否</note>
+  <note type="concise">北宋隱士。與黃庭堅交游。黃庭堅在崇寧元年（1102年）結束川蜀貶謫後、再貶宜州前的這段期間，為他的書齋題寫了著名的七律《題胡逸老致虛庵》。此外，在黃庭堅的文集中亦收錄有《與胡逸老書》討論書法學習（如雙鉤執筆法）。（g007p0667）</note>
+</person>
+<person xml:id="A049939" ana="historical">
+  <persName xml:lang="zho-Hant">周元翁</persName>
+  <persName type="alternative" xml:lang="zho-Hant">周壽</persName>
+  <persName type="alternative" xml:lang="zho-Hant">周才翁</persName>
+  <persName type="alternative" xml:lang="zho-Hant">季老</persName>
+  <sex value="1"/>
+  <note type="dynasty">
+    北宋
+  </note>
+  <note type="placeOfOrigin">
+    <placeName>營道
+      <ref target="http://authority.dila.edu.tw/place/">PL000000029913</ref>
+    </placeName>
+  </note>
+  <note type="monk">否</note>
+  <note type="concise">北宋官員與文人，為宋明理學奠基人周敦頤的長子。曾與黃庭堅為同僚，兩人交情深厚；黃庭堅稱其「純粹動金石，清節不污，雖與日月爭光可也」。（g007p0668）</note>
+</person>
+<person xml:id="A049940" ana="historical">
+  <persName xml:lang="zho-Hant">桑仲</persName>
+  <sex value="1"/>
+  <note type="dynasty">
+    北宋
+    南宋
+  </note>
+  <note type="monk">否</note>
+  <note type="concise">北宋時期叛兵首領，後盤據襄陽、鄧州一帶。史載北宋將軍王以寧在任內曾對桑仲等武裝勢力進行招撫，使其接受南宋朝廷改編（後來朝廷任命桑仲為襄陽、鄧隨郢州鎮撫使）。（g007p0674）</note>
+</person>
+<person xml:id="A049941" ana="historical">
+  <persName xml:lang="zho-Hant">劉安世</persName>
+  <persName type="alternative" xml:lang="zho-Hant">劉元城</persName>
+  <persName type="alternative" xml:lang="zho-Hant">器之</persName>
+  <sex value="1"/>
+  <note type="dynasty">
+    北宋
+    南宋
+  </note>
+  <note type="placeOfOrigin">
+    <placeName>大名府
+      <ref target="http://authority.dila.edu.tw/place/">PL000000001536</ref>
+    </placeName>
+  </note>
+  <note type="monk">否</note>
+  <note type="concise">北宋官員。剛直諫官、人稱「殿上虎」。與同樣剛正不阿的曾開為好友。（g007p0681）</note>
+</person>
+<person xml:id="A049942" ana="historical">
+  <persName xml:lang="zho-Hant">智嶅</persName>
+  <persName type="alternative" xml:lang="zho-Hant">淨慈監寺智嶅</persName>
+  <sex value="1"/>
+  <note type="dynasty">
+    明
+  </note>
+  <note type="monk">是</note>
+  <note type="concise">明朝淨慈寺僧人。曾拖欠國稅，又私自替人剃度出家而觸犯刑律，連帶使當時住持道聯依例被貶謫到五台山。（g007p0712）</note>
+</person>
+<person xml:id="A049943" ana="historical">
+  <persName xml:lang="zho-Hant">釋臻</persName>
+  <persName type="alternative" xml:lang="zho-Hant">南屏僧釋臻</persName>
+  <sex value="1"/>
+  <note type="dynasty">
+    元
+  </note>
+  <note type="monk">是</note>
+  <note type="concise">元朝南屏寺僧人。與鐵笛道人楊維楨為方外友。（g007p0714）</note>
+</person>
+<person xml:id="A049944" ana="historical">
+  <persName xml:lang="zho-Hant">釋現</persName>
+  <persName type="alternative" xml:lang="zho-Hant">南屏僧釋現</persName>
+  <sex value="1"/>
+  <note type="dynasty">
+    元
+  </note>
+  <note type="monk">是</note>
+  <note type="concise">元朝南屏寺僧人。與鐵笛道人楊維楨為方外友。（g007p0714）</note>
+</person>
+<person xml:id="A049945" ana="historical">
+  <persName xml:lang="zho-Hant">釋信</persName>
+  <persName type="alternative" xml:lang="zho-Hant">南屏僧釋信</persName>
+  <sex value="1"/>
+  <note type="dynasty">
+    元
+  </note>
+  <note type="monk">是</note>
+  <note type="concise">元朝南屏寺僧人。與鐵笛道人楊維楨為方外友。（g007p0714）</note>
+</person>
+<person xml:id="A049946" ana="historical">
+  <persName xml:lang="zho-Hant">煜上人</persName>
+  <persName type="alternative" xml:lang="zho-Hant">淨慈煜上人</persName>
+  <sex value="1"/>
+  <note type="dynasty">
+    明
+  </note>
+  <note type="monk">是</note>
+  <note type="concise">明朝淨慈寺僧人。與浙江行中書省郎中參左鎮將陳基友好。（g007p0720）</note>
+</person>
+<person xml:id="A049947" ana="historical">
+  <persName xml:lang="zho-Hant">石亨</persName>
+  <persName type="alternative" xml:lang="zho-Hant">鎮朔大將軍</persName>
+  <sex value="1"/>
+  <note type="dynasty">
+    明
+  </note>
+  <note type="placeOfOrigin">
+    <placeName>渭南
+      <ref target="http://authority.dila.edu.tw/place/">PL000000043278</ref>
+    </placeName>
+  </note>
+  <note type="monk">否</note>
+  <note type="concise">明朝軍事將領。景泰八年（1457年），石亨、徐有貞等人發動「奪門之變」，迎回明英宗復位。他們為了邀功，誣陷于謙謀立外藩，導致于謙蒙冤被殺。（g007p0721）</note>
+</person>
+<person xml:id="A049948" ana="historical">
+  <persName xml:lang="zho-Hant">徐有貞</persName>
+  <persName type="alternative" xml:lang="zho-Hant">徐珵</persName>
+  <persName type="alternative" xml:lang="zho-Hant">元玉</persName>
+  <persName type="alternative" xml:lang="zho-Hant">武功伯</persName>
+  <sex value="1"/>
+  <note type="dynasty">
+    明
+  </note>
+  <note type="placeOfOrigin">
+    <placeName>吳縣
+      <ref target="http://authority.dila.edu.tw/place/">PL000000009992</ref>
+    </placeName>
+  </note>
+  <note type="monk">否</note>
+  <note type="concise">明朝官員（官至內閣首輔、兵部尚書，封武功伯）。景泰八年（1457年），石亨、徐有貞等人發動「奪門之變」，迎回明英宗復位。他們為了邀功，誣陷于謙謀立外藩，導致于謙蒙冤被殺。（g007p0721）</note>
+</person>
+<person xml:id="A049949" ana="historical">
+  <persName xml:lang="zho-Hant">吳珫</persName>
+  <persName type="alternative" xml:lang="zho-Hant">吳充</persName>
+  <persName type="alternative" xml:lang="zho-Hant">甘泉子</persName>
+  <sex value="1"/>
+  <note type="dynasty">
+    明
+  </note>
+  <note type="placeOfOrigin">
+    <placeName>湖州府
+      <ref target="http://authority.dila.edu.tw/place/">PL000000013000</ref>
+    </placeName>
+  </note>
+  <note type="monk">否</note>
+  <note type="concise">明代藏書家和學者。與孫一元，劉麟，龍霓，陸崑唱和結社，號苕溪，稱苕溪五隱。（g007p0726）</note>
+</person>
+<person xml:id="A049950" ana="historical">
+  <persName xml:lang="zho-Hant">陸崑</persName>
+  <persName type="alternative" xml:lang="zho-Hant">如玉</persName>
+  <sex value="1"/>
+  <note type="dynasty">
+    明
+  </note>
+  <note type="placeOfOrigin">
+    <placeName>湖州府
+      <ref target="http://authority.dila.edu.tw/place/">PL000000013000</ref>
+    </placeName>
+  </note>
+  <note type="monk">否</note>
+  <note type="concise">明朝官員，初授清豐知縣，後因廉能擢升為南京河南道監察御史。他在正德年間退居家鄉苕溪一帶，與孫一元、劉麟、龍霓、吳珫等人結社吟詠，合稱「苕溪五隱」。（g007p0726）</note>
 </person>
       </listPerson>     
     </body>
